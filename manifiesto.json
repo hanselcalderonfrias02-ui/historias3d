@@ -1,0 +1,475 @@
+{
+ "version": "2026-12-28-paquete",
+ "paquete": {
+  "url": "paquete.zip",
+  "sha256": "4f2aa0e28279ac071c886aeae0ff1ad7ff4806654f73e0d51d003fd5288accd5",
+  "tamano": 1901590
+ },
+ "archivos": {
+  "motor/CONTRATOS.md": {
+   "sha256": "2c1d90ba320bc846a8d7244a4c2e2ab8ae9f4f40a7162a4f92963c42c99b243e"
+  },
+  "motor/FORMATO-MINIATURA.md": {
+   "sha256": "92b5a10d884ce5bb42199a24e8cb13011e2dbb0ae9bde1c4c3662d90bd480de8"
+  },
+  "motor/FORMATO-RODAJE.md": {
+   "sha256": "a0ffb8f4860f99d57e427608403012f505223b32d8819d5fad7bded5e234b823"
+  },
+  "motor/actuacion.py": {
+   "sha256": "e75be003b2b2cd912c5c43c7331117dc9d15c929f8798b9c128aee8049a24cbc"
+  },
+  "motor/catalogo.json": {
+   "sha256": "a422354a91628972cb1c17248d01e93516bdd4888790ae3840babd10f62e460d"
+  },
+  "motor/comparar.py": {
+   "sha256": "d98bf7f812274e4cbd6e71235c70fbfd2cfc2b352d5526257697422a76082143"
+  },
+  "motor/fuentes/ArchivoBlack-OFL.txt": {
+   "sha256": "3173acd82f8c6159b5b1037b539fcbd4edff68e65c2ea8b9412b5a5ca97b08ff"
+  },
+  "motor/fuentes/ArchivoBlack.ttf": {
+   "sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180"
+  },
+  "motor/fuentes/Inter-OFL.txt": {
+   "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  "motor/fuentes/Inter.ttf": {
+   "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+  },
+  "motor/hacer.py": {
+   "sha256": "65d8199e7bc6ff92bd0c359344be41bffc9b3dee4b258b496fc2639377b9394a"
+  },
+  "motor/largo/__init__.py": {
+   "sha256": "0d66c8e54861c1c5831a364766778f551c9741b37cb215040993e943599ed1c7"
+  },
+  "motor/largo/cola.py": {
+   "sha256": "061beaabe4c9f44266ec0f425db07538c99b6aebb696b6900f1f2669efee4a51"
+  },
+  "motor/largo/progreso.py": {
+   "sha256": "4ef60bbc0df7e68440092100273e7bb5733213a6547081c4a102ff5aa923778b"
+  },
+  "motor/largo/sonido.py": {
+   "sha256": "fb6d6c3b8d7ed55c9adfc0f24f222ef763bb19148c7dc5c2325ad8d4a856629d"
+  },
+  "motor/largo/tandas.py": {
+   "sha256": "ec1fc46c8fbf2976b187fb49ca4a83b98f68f3e12ac52188697576c8d5ff3395"
+  },
+  "motor/largo/textos.py": {
+   "sha256": "6811dde45ca96f36968508f244b0b01b44c05ac9f40e1b9d78592d0f8cd9c033"
+  },
+  "motor/largo/voz.py": {
+   "sha256": "cbef38ca707884d42bc8c9c5114cff041a8795712de379b9f347dce462e62566"
+  },
+  "motor/miniatura.py": {
+   "sha256": "a1824ff3d99a5c4f014b138bb4460426a35762f7acfa8ba42ff227486e6cf012"
+  },
+  "motor/pagina/capa2d.js": {
+   "sha256": "d60a9f25d0bf7624ba13726a16c3292833a53b593a1a8512a6fca5f7e7eebeff"
+  },
+  "motor/pagina/decorados/ambiente.js": {
+   "sha256": "af8b76a82de2cdbf79566de1abe89a1b2520139e79c7ea8af1fe5199a2b947ae"
+  },
+  "motor/pagina/decorados/aula.js": {
+   "sha256": "d7b7d0173d2de3493989f2107d3ee5fbe6831b19f03753ac58725158d7a41506"
+  },
+  "motor/pagina/decorados/autobus.js": {
+   "sha256": "bad8cb0ea12485d6c76f7804c16a208641aef990f88417bd043ab949c7acc186"
+  },
+  "motor/pagina/decorados/azotea.js": {
+   "sha256": "d3c6068fc8c74801e6a12f9a672765a84513ec790ee1e103aaf762dc5e70b504"
+  },
+  "motor/pagina/decorados/bano.js": {
+   "sha256": "9c82a6dfed0b3b2a790a2ffaba7f31bcbc65c4f7b93dd585c27049a23c27d0e4"
+  },
+  "motor/pagina/decorados/biblioteca.js": {
+   "sha256": "1b32835d6fe1e854c56e476ca8595574fa00e190c534a80a1f942b8bd6788db7"
+  },
+  "motor/pagina/decorados/cafeteria.js": {
+   "sha256": "02798e3c9dbdf6495c7be66c1c5a38c648c638a6acbb70dbbdd87eca81477c02"
+  },
+  "motor/pagina/decorados/calle.js": {
+   "sha256": "408e7f42df511e06c65dad61246195d2537a4b3fc757f24ffc1274b8a25e7c34"
+  },
+  "motor/pagina/decorados/campo.js": {
+   "sha256": "db4e8b9c83a5a1cd28c0440cf12a7e016aba29a46086c12e5ea8afa1a0da5381"
+  },
+  "motor/pagina/decorados/carretera.js": {
+   "sha256": "7239dcd7291d314b716d9a0c25071f6f1806ff64843960d10cfffceea07b7763"
+  },
+  "motor/pagina/decorados/coche.js": {
+   "sha256": "20635051d6202d5ca552ff3102d238e41f841542f9aa097b3fa4b7a37d1f88cd"
+  },
+  "motor/pagina/decorados/cocina.js": {
+   "sha256": "985eb898c9bc87a28346c950ad756ab53dd9e738f085f7c3d8567bbd659cc9ea"
+  },
+  "motor/pagina/decorados/comedor.js": {
+   "sha256": "b0434b303304d1e7a8abb6251e48802bc6b2ea2a5f87ba9361844f4d780f368a"
+  },
+  "motor/pagina/decorados/cuarto.js": {
+   "sha256": "b618efc244882ce1d111d75a9b84f8a7ff5fefbe59ebc8676b2d0eb98cfcc2c5"
+  },
+  "motor/pagina/decorados/despacho.js": {
+   "sha256": "f0ec7191ba1e351e22c4b130fc49fce40222afc624245256ee165263d62df89c"
+  },
+  "motor/pagina/decorados/entrada_colegio.js": {
+   "sha256": "d2bf81a125a443ce259b1d16851bff8fce9cf91823e79f078c504c4ea21edd6d"
+  },
+  "motor/pagina/decorados/exterior.js": {
+   "sha256": "b820d784a2164e79c20aeec091c74f06c895972fa2660ae899ed0643f6a1de60"
+  },
+  "motor/pagina/decorados/exteriores.js": {
+   "sha256": "4a8596c03cc910202974b7d2f8d427eace1d3c11b39b9a26a2b6a381abec5793"
+  },
+  "motor/pagina/decorados/gimnasio.js": {
+   "sha256": "bfe960c050f5d188c63d8aa74b8eb6bbbb080848c2f6f12b31b555402d9f564a"
+  },
+  "motor/pagina/decorados/grandes_exteriores.js": {
+   "sha256": "0ea2e099e276012dca75d799cf235d64929622146da41265c6257e31af7148cf"
+  },
+  "motor/pagina/decorados/grandes_interiores.js": {
+   "sha256": "308cf01b180870d6bbc5c390da8db55c7fc2952beb1966d0fe6cb9b36b859acf"
+  },
+  "motor/pagina/decorados/hospital.js": {
+   "sha256": "73d624ea4cd111ee9f0d38b5fd961bfbacee5283c1e8f4d56022939986133ca8"
+  },
+  "motor/pagina/decorados/indice.js": {
+   "sha256": "9fd264ca2b29468a79f0bb57aa03fc9b7ef0a7ca1c36b509d4ec1b1e88f31e7e"
+  },
+  "motor/pagina/decorados/interior.js": {
+   "sha256": "1c3a3a54a055cace558dd955a2bd8b3cf2e2eac3118559e7ac2c3c3807ac4be2"
+  },
+  "motor/pagina/decorados/interiores.js": {
+   "sha256": "19fbe9a12813741cfb0a8aaf72c163ad68c5acc7849e5dbda57eec578aa41731"
+  },
+  "motor/pagina/decorados/jardin.js": {
+   "sha256": "f1b6381e9a0d7bdfdbcf0bacc1289dfc6cb33064373def0e408a0bb3f81a0c56"
+  },
+  "motor/pagina/decorados/nuevos.js": {
+   "sha256": "63968950f7142ea3c436cfc324bc44acc25a9c92925d24ef85d8076b0f1d8ee6"
+  },
+  "motor/pagina/decorados/oficina.js": {
+   "sha256": "156ce37bc8de0a8d34ce99d7a9bb6c848adb4d14d9c531202f9a9ac82b32c6f3"
+  },
+  "motor/pagina/decorados/parque.js": {
+   "sha256": "bb4738ff3fe78c25720a60db3b848551f6c5ca0602161fc068b66dcaf11399b9"
+  },
+  "motor/pagina/decorados/pasillo.js": {
+   "sha256": "465a6dee85f20d84d6b9d8c420d9ef259afd93e5d334d7e06d7ea4f91bd61d54"
+  },
+  "motor/pagina/decorados/patio.js": {
+   "sha256": "797e41bc595cc7e32e5b75fcaddceabd4975c6e945cd56bce861c2c422a506ef"
+  },
+  "motor/pagina/decorados/piezas.js": {
+   "sha256": "2c3e0e4135169f41094bcd019470be14454fb8e1e86c3817f392d57b7319f32a"
+  },
+  "motor/pagina/decorados/piezas_exterior.js": {
+   "sha256": "87905086cdb67852e795454ae4fca94b4839ba233be0cf424c07f2acc59db7ee"
+  },
+  "motor/pagina/decorados/piezas_interior.js": {
+   "sha256": "c5b50c8d4d14137b41034ee3069c1cbdf8b9c9c06de562443872700ae9d619f6"
+  },
+  "motor/pagina/decorados/piscina.js": {
+   "sha256": "4183b5c4976bea92cde12f3f60530625af59d560e9012eba921434beaaf54014"
+  },
+  "motor/pagina/decorados/plato.js": {
+   "sha256": "915dc5320f45623c41e98edb85ac45301056dc22fdc2be5e634910fef2f0b932"
+  },
+  "motor/pagina/decorados/playa.js": {
+   "sha256": "e3d09da3246a557e164b9b0d037ee44660de35419c8a6c5b187eeca7c131a26d"
+  },
+  "motor/pagina/decorados/plaza.js": {
+   "sha256": "cb50c5e746d473b6f4288a1e6d3a86cd9fcf00884ed305b26eb5cca6908acdb9"
+  },
+  "motor/pagina/decorados/portal.js": {
+   "sha256": "dc74dc0c0e8dce2edd6ebf34a58a9988074734d840f05ca222a421a9e81b2764"
+  },
+  "motor/pagina/decorados/salon.js": {
+   "sha256": "91904489a196db8a8475c8eb3ba1dc3fa4aef5b7a974650de89f9e663bbd926e"
+  },
+  "motor/pagina/decorados/salon_actos.js": {
+   "sha256": "b8b3712965207984576498f9fb66584852459836b44fd1908ab8f650778cff0d"
+  },
+  "motor/pagina/decorados/tienda.js": {
+   "sha256": "8bdc1b3f18355dee2b803db986944a1153a5681e945aa2910a54ccd27d4da094"
+  },
+  "motor/pagina/decorados/vehiculos.js": {
+   "sha256": "ee9b4fbe0dc087b12f8e0e16adc807824d6655986fa3ab09cadbde1a368de6db"
+  },
+  "motor/pagina/decorados.js": {
+   "sha256": "a865757d1aebae60be6af0cf116f516ee62f7ac11f834150e92fb4a1dbb6c218"
+  },
+  "motor/pagina/escena/acciones.js": {
+   "sha256": "4f546e774bb9aa724065a39a3cb7dd92e3aa1cf7ecebe0dfcfd732829a3b042c"
+  },
+  "motor/pagina/escena/camaras.js": {
+   "sha256": "f4cc5dfcdbf21d01dcc2e67de0fb51e9b9d907f93c4f74e1d955d9686d1cc7b2"
+  },
+  "motor/pagina/escena/catalogo.js": {
+   "sha256": "69a768895e30f2aad5a94c4d061238695040f1ff02d85f2518684c4cc636be56"
+  },
+  "motor/pagina/escena/interacciones.js": {
+   "sha256": "8a0b91b352c445f0bc09c5cee5246c32416b96d8c6054e18a98d4ac42789709b"
+  },
+  "motor/pagina/escena/revisar.js": {
+   "sha256": "f414ee7b4bbaa4fa09f8423f66fa72ab428eda76c2c22d6e2973ca80a52dfb5b"
+  },
+  "motor/pagina/historias.js": {
+   "sha256": "b37add4c54959aa2d90d9d2a39d11b6bca8e1957ec19b3e0018077438416071e"
+  },
+  "motor/pagina/index.html": {
+   "sha256": "218f51dca62e5146afbe5e1a6db6e2182038fc7a02dbefa0607009542e25e83e"
+  },
+  "motor/pagina/insertos/cifras.js": {
+   "sha256": "f5aa51d9d4c8be0baef2daab889fbef6c7aab30cc64c33e7fb9db71e6efb39a9"
+  },
+  "motor/pagina/insertos/efectos.js": {
+   "sha256": "56c81852b003237b8b4b71d06e296b5f5f0024bc4de02e9c7262751c481c2fac"
+  },
+  "motor/pagina/insertos/indice.js": {
+   "sha256": "6b7646a082d6be7cc6861e8db7008c27a28b74f321718a73837716fc5affd8bd"
+  },
+  "motor/pagina/insertos/mapa.js": {
+   "sha256": "66c089f61b86efa72a1716e4fac830942412f7d06ef4d565e7f56be9d20f79ac"
+  },
+  "motor/pagina/insertos/movil.js": {
+   "sha256": "93e94245ff4ff59fbff45999090208e8e74944b7ec4bab1b8d71595224246874"
+  },
+  "motor/pagina/insertos/pantalla.js": {
+   "sha256": "b5758e0547e4265097b9b2401046c6bb6951614a2b5938c3732d096b820fe383"
+  },
+  "motor/pagina/insertos/papel.js": {
+   "sha256": "eb1edd478b0a27934583d42436618826b372be9f753f7c395b3b5e4fc0e8f170"
+  },
+  "motor/pagina/insertos/poder.js": {
+   "sha256": "eadc38d5001939e53a894a0ee952aef59b5ea421bf5b7fa016e51c01a986ee23"
+  },
+  "motor/pagina/insertos/rotulos.js": {
+   "sha256": "5a8f706b9d1eb3e16553ec3698597c1f95b0c1f244a1a2a69cbc421469bb5518"
+  },
+  "motor/pagina/insertos/sistema.js": {
+   "sha256": "a068974f8c007e6f6ec9ceb4f99dbabd25e0bc0c252de118f0f5443cf35fb196"
+  },
+  "motor/pagina/insertos/todos.js": {
+   "sha256": "875ffdd4088989911364b620af3707572155809f32fda35f040bdcf86a8c99d0"
+  },
+  "motor/pagina/miniatura.js": {
+   "sha256": "a74d5527fed8ea9cdb97a901a1037e8caf24c143c13eb6024f25f58ba7458231"
+  },
+  "motor/pagina/motor.js": {
+   "sha256": "0614fc73e8a43fd4e7f25c4e788b53003986fb44c7415110096451335fd9edc9"
+  },
+  "motor/pagina/munecos/andar.js": {
+   "sha256": "571850e21ef2e41eecf0dca9927997177a65612dc6e1c756fcb302438fdc1aa6"
+  },
+  "motor/pagina/munecos/cabeza.js": {
+   "sha256": "dde6c7e98f6d29a99eaa281ba9688cf71c6907de684b948070f4d4e87b30251a"
+  },
+  "motor/pagina/munecos/caras.js": {
+   "sha256": "47c88a9efdc0abefb9348da15c2203be0ead553b3e1ae04345057b5a6b36b718"
+  },
+  "motor/pagina/munecos/gestos.js": {
+   "sha256": "42c6c918ca1a2b0503c1e40f978a1f40abc4a3d77091601ff52da5998915c91d"
+  },
+  "motor/pagina/munecos/indice.js": {
+   "sha256": "5c276bae8856388dee06256e83090797cc6b89da3c00197ebe750d98836b4d62"
+  },
+  "motor/pagina/munecos/manos.js": {
+   "sha256": "818642a71fca8f5b960c8cace6de09e1a3060d92a3707b61690e6e978e4046f3"
+  },
+  "motor/pagina/munecos/pelo.js": {
+   "sha256": "d96b135fd11a7a816c3df9a84fdba523eb9f393b4c385bd90e60cf16921c5d29"
+  },
+  "motor/pagina/munecos/reparto.js": {
+   "sha256": "2bfec9dc840c28ac7b5a4a96ca5452df0569f202c60d949e6020c78b31e71f2b"
+  },
+  "motor/pagina/munecos.js": {
+   "sha256": "6beec1814342840f95f2ac1c471e238c4a7696fb73ca6f5ba6160145bbad7bfa"
+  },
+  "motor/pagina/objetos/animales.js": {
+   "sha256": "db42f42801d4eb899d96c96d3fdceed211e8fbaba8473f00d00c06ee011841e4"
+  },
+  "motor/pagina/objetos/basicos.js": {
+   "sha256": "ecd644ce69599c345cc945f7f49c2f969e6e056d52090872651e8753d9fc0b90"
+  },
+  "motor/pagina/objetos/casa.js": {
+   "sha256": "3ca3081cf04e0276f3f28783106364b16e1ac91cff6c27714ed90a11192cc752"
+  },
+  "motor/pagina/objetos/cole.js": {
+   "sha256": "8aecbc805d53a2a26effa976b4821e7e887b69c3d0568afec6308263bca71bf2"
+  },
+  "motor/pagina/objetos/comida.js": {
+   "sha256": "67829624963aaaf11acf1f0626a3ee187e9b8c1bbe403e00533cf4b356849400"
+  },
+  "motor/pagina/objetos/comun.js": {
+   "sha256": "b268e77d9683f8c85ec674a70bd3956de3c8e429696e8edc08c6a75c44710bf9"
+  },
+  "motor/pagina/objetos/extra.js": {
+   "sha256": "7168ced653b566987a580bf8dc90721806b48d381fa5e5221015f8a57d6357c5"
+  },
+  "motor/pagina/objetos/indice.js": {
+   "sha256": "f50baa1fd3190285621bfbf35d0ad2ebd45140943c91dea948b0c44c186ca2f6"
+  },
+  "motor/pagina/objetos/respaldo.js": {
+   "sha256": "88e92997520b940723963678e07f494d45d70b315462fdee7fcdf07c909e16cd"
+  },
+  "motor/pagina/objetos/tecno.js": {
+   "sha256": "2a7982b84e80ea4356664df31a7597c887e8896c0079a7344ca03ecc485c8e24"
+  },
+  "motor/pagina/objetos/todos.js": {
+   "sha256": "366bb1f8803a134d94fd687211fc0a6e1e35d8bc2ae3106552a70c94a8438167"
+  },
+  "motor/pagina/objetos/varios.js": {
+   "sha256": "205165c8f485cf07b901d1f715ca8bce069bd88905c1262d013735060782c496"
+  },
+  "motor/pagina/util.js": {
+   "sha256": "d58cbabff5ecc7b24aca80fa2840a91ae49d53deb4e807e44ce8f6b7badb941a"
+  },
+  "motor/rodaje/continuidad.py": {
+   "sha256": "9b8af167d2bdc7e4cd2a231ed1c0387aad1d5ccc76f9727fd342d395d44213c1"
+  },
+  "motor/rodaje/director.py": {
+   "sha256": "8d79af50f5311afedd8ddaabd14762a508d34de55f7c19cd1baac66ef30ff47e"
+  },
+  "motor/rodaje/lector.py": {
+   "sha256": "4335221cccb044113827c474f0a3495b20693009aa24083cf84ebcbcf6db7168"
+  },
+  "motor/rodaje/sinonimos.txt": {
+   "sha256": "a6464bafc6eb114e2cdbfaad81b3ec2047b49cd5785953c07a3b59521d15ec46"
+  },
+  "motor/rodaje/vocabulario.py": {
+   "sha256": "792db6b05a1122abeec6df2e426279eea04e4e51facebbe9cdb1de4b3301be11"
+  },
+  "motor/rodaje.py": {
+   "sha256": "0ba5b7c97debd6ae0dc15ae83394515a6ad99938c82cc0c6a01ab8ef7fe4c2c3"
+  },
+  "motor/three/LICENSE": {
+   "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+  },
+  "motor/three/addons/environments/RoomEnvironment.js": {
+   "sha256": "85869bdd22f7cf0b22e68dcefe6cb710480af0f5c901a76f7a7764fd07fc8014"
+  },
+  "motor/three/addons/geometries/RoundedBoxGeometry.js": {
+   "sha256": "d20aeaf7077c459a8d952d215738d7b44fba028440bb862d84b622a34f0c80bb"
+  },
+  "motor/three/addons/geometries/TextGeometry.js": {
+   "sha256": "8d521febde27408b8b4bce887936445bfd801521147e63dc3b1f7ac1d066857c"
+  },
+  "motor/three/addons/libs/opentype.module.js": {
+   "sha256": "6897287898532ec3b9e33e1db73bdd9fd3c6131101ea0c0f62da000a0584b2fb"
+  },
+  "motor/three/addons/lights/RectAreaLightTexturesLib.js": {
+   "sha256": "438c9aa76f101f1f515e09ce674fb062a3ea04d33fc2d0320b0b9755fd17f5d2"
+  },
+  "motor/three/addons/lights/RectAreaLightUniformsLib.js": {
+   "sha256": "b35b74887bd558a05cd39be33e278a37852187591161f10ad5d96c9c2893343c"
+  },
+  "motor/three/addons/loaders/DRACOLoader.js": {
+   "sha256": "8a90b39b6c0d7faa70410cdd19348029a83a9f2d5f71e11b665a5f48330a4c72"
+  },
+  "motor/three/addons/loaders/FontLoader.js": {
+   "sha256": "1f0da5a44cf7051a4a3b348dc483315e48fb90fb9b85898d0dd3cb077afe30d8"
+  },
+  "motor/three/addons/loaders/GLTFLoader.js": {
+   "sha256": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44"
+  },
+  "motor/three/addons/loaders/RGBELoader.js": {
+   "sha256": "f0e87d0008d9484d31358b32befd1bf80e4301f77573cc9a7cf7d871cc3f64b4"
+  },
+  "motor/three/addons/loaders/TTFLoader.js": {
+   "sha256": "726398fbbf9e913c35139d13be0405a01fee4acb243efb16765b15cd26b9cb3c"
+  },
+  "motor/three/addons/math/SimplexNoise.js": {
+   "sha256": "9b8d541b77b0ddc79afaa6a1de8941452c191b8b9006f04e7b8fc422e2b263f7"
+  },
+  "motor/three/addons/objects/Reflector.js": {
+   "sha256": "012ecf98f5fc9bd262871e33d79392a25c04c2573ed68852eb3b8d2d39f9808b"
+  },
+  "motor/three/addons/objects/Sky.js": {
+   "sha256": "eacd17d5debec3b909d1208304d70024a59c38c58b6533fcd4711f8a6a0b63bc"
+  },
+  "motor/three/addons/objects/Water.js": {
+   "sha256": "57eccb0c10e5d6c86a4e92a99f53a006c7c66a7fdc3102a0e141dfca3c614594"
+  },
+  "motor/three/addons/postprocessing/BokehPass.js": {
+   "sha256": "581ad606035764f92a6c5124980ddeb78c09cb076d2bdeb6c760ca9d0a8332ec"
+  },
+  "motor/three/addons/postprocessing/EffectComposer.js": {
+   "sha256": "d234e578618fa816955ebdc059c049c577e203e650e33cf22bde3f232c29e669"
+  },
+  "motor/three/addons/postprocessing/GTAOPass.js": {
+   "sha256": "980b036767c439cf2aadd0e869b2e51b2ec00736a75a5ad1bb69dddb03254fe8"
+  },
+  "motor/three/addons/postprocessing/MaskPass.js": {
+   "sha256": "328cf7db0da5d9be83ffe39d54b01d5ac1fddf108cc98182ddbb056f5c8b537f"
+  },
+  "motor/three/addons/postprocessing/OutputPass.js": {
+   "sha256": "32f879d2179087676631c799857a885586b3cdd13b9731bd3b13f06428bd58b7"
+  },
+  "motor/three/addons/postprocessing/Pass.js": {
+   "sha256": "b3c6128340eaa37e40a6a2f1b738e894c855239417d50959759b34a2b5e89f92"
+  },
+  "motor/three/addons/postprocessing/RenderPass.js": {
+   "sha256": "6c9b8a539ea16e898f65e4760f14937ef9ea94043bd9842c141e0301f41903e8"
+  },
+  "motor/three/addons/postprocessing/ShaderPass.js": {
+   "sha256": "3b28a1ee27e0eb96c0eab137a1f442ccf127a926904eced2d51e125ec44af781"
+  },
+  "motor/three/addons/postprocessing/UnrealBloomPass.js": {
+   "sha256": "3bd23a1097af75c7002d0ffc21a6c14f45c4dd701dbaf737030dfc61fb7c64d9"
+  },
+  "motor/three/addons/shaders/BokehShader.js": {
+   "sha256": "a6558cc4baf2c372c192828e9fffcf088d22f80291ac72a13a5be6d3b7a18ddc"
+  },
+  "motor/three/addons/shaders/CopyShader.js": {
+   "sha256": "4e3346db194db56a596cd074e9bdb39fb5eb52040c333e0d29dc4eb1324d3b1d"
+  },
+  "motor/three/addons/shaders/GTAOShader.js": {
+   "sha256": "e1f5dd89bca4ee679a4aca50c3ef3513926be71f6860c38e31a62cc9d7120b39"
+  },
+  "motor/three/addons/shaders/HorizontalTiltShiftShader.js": {
+   "sha256": "f733ecf595f8eb186e0af47cc935d0544b45e6d2f238631860126f73573b8230"
+  },
+  "motor/three/addons/shaders/LuminosityHighPassShader.js": {
+   "sha256": "9f4866f9abb2d96fd83eec46ba4bf2165b22155a7a37ff425c0f60eba18007cb"
+  },
+  "motor/three/addons/shaders/OutputShader.js": {
+   "sha256": "4944cecd49c0d4d1520a4d927bde8a590fd43f041ee913252b9451855a01d0f0"
+  },
+  "motor/three/addons/shaders/PoissonDenoiseShader.js": {
+   "sha256": "3dab419b23529f8fd59e2713458502f9f51d2dd3af3e1285dc671fcc451d49fb"
+  },
+  "motor/three/addons/shaders/VerticalTiltShiftShader.js": {
+   "sha256": "ad1184ac6ff50cf6f9110f7cf07c542bbb23ddff9d8538564a39425ef40fa172"
+  },
+  "motor/three/addons/utils/BufferGeometryUtils.js": {
+   "sha256": "c25b7930e570e9ec56173cd3b866ec8d2e10016630db3937efb439daf1cedbf6"
+  },
+  "motor/three/addons/utils/SkeletonUtils.js": {
+   "sha256": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991"
+  },
+  "motor/three/three.module.min.js": {
+   "sha256": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7"
+  },
+  "programa/actualizar.py": {
+   "sha256": "032e760403f737fe739a1eef7451722b904ee657c80616e14486b9c3f299b043"
+  },
+  "programa/ejemplo/historia.txt": {
+   "sha256": "990ab44b34401680440a61d32b154599f16c24d5daf566963fd268218ec254e7"
+  },
+  "programa/nucleo.py": {
+   "sha256": "18cdde930c99fec3b7c6e166c7a82f2332939bb5904e166c3c01fec6de5e3f66"
+  },
+  "programa/pagina/index.html": {
+   "sha256": "0f709f21852aa4e3844c88fa41ea98c126d695ccf03a4c73f7bc3d6d5004cad1"
+  },
+  "programa/programa.py": {
+   "sha256": "5d3670f3ae6e0bf6125a3f1f355ec4fb9e20b200005d253bf1f56e8ee22e4bd0"
+  },
+  "programa/publicar_actualizacion.py": {
+   "sha256": "b83c3c88f79c5b2b12b1d8b3cf4eeac9627d0e1066b20ce48701d62d7170afc7"
+  },
+  "programa/requisitos.txt": {
+   "sha256": "6c6b104c94cfa8bcb56884b93571936de3ad3cfa92c99e835331674c977d5b57"
+  }
+ }
+}
