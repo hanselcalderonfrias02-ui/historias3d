@@ -1,9 +1,9 @@
 {
- "version": "2026-12-28-estornudo",
+ "version": "2026-12-29-audio-ingles",
  "paquete": {
   "url": "paquete.zip",
-  "sha256": "b9f784a2453ad873e5a51bea2948bfa0da7744aaabd7911af7653f7cdd7cb1db",
-  "tamano": 1918479
+  "sha256": "237b6558658e54f9b93bd3765098520ae7abd48ffec0b759fc777b95079968af",
+  "tamano": 1925677
  },
  "archivos": {
   "motor/CONTRATOS.md": {
@@ -37,7 +37,10 @@
    "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
   },
   "motor/hacer.py": {
-   "sha256": "65d8199e7bc6ff92bd0c359344be41bffc9b3dee4b258b496fc2639377b9394a"
+   "sha256": "88cc50a9c7de9667f1598e60307604f16f9494c8388515f81f7105bbdf874afb"
+  },
+  "motor/ingles.py": {
+   "sha256": "300d3a97fa44d69dc9a76ca2d2958a1dbda143af6b4eba6418860f2871d4a164"
   },
   "motor/largo/__init__.py": {
    "sha256": "0d66c8e54861c1c5831a364766778f551c9741b37cb215040993e943599ed1c7"
@@ -457,13 +460,13 @@
    "sha256": "990ab44b34401680440a61d32b154599f16c24d5daf566963fd268218ec254e7"
   },
   "programa/nucleo.py": {
-   "sha256": "18cdde930c99fec3b7c6e166c7a82f2332939bb5904e166c3c01fec6de5e3f66"
+   "sha256": "5b4f6b367f86193fa8048c5fdcc23cfc780299c1abce3135c14279cd77b275c2"
   },
   "programa/pagina/index.html": {
-   "sha256": "0f709f21852aa4e3844c88fa41ea98c126d695ccf03a4c73f7bc3d6d5004cad1"
+   "sha256": "df1fa20ee5f3b7406f83df5f2e25a83a9089538d4e82b8085cc44c252a653dec"
   },
   "programa/programa.py": {
-   "sha256": "5d3670f3ae6e0bf6125a3f1f355ec4fb9e20b200005d253bf1f56e8ee22e4bd0"
+   "sha256": "d07e96b312376f119aa30760d943f79f6a6e55c09326880932e02ee7872fbffc"
   },
   "programa/publicar_actualizacion.py": {
    "sha256": "b83c3c88f79c5b2b12b1d8b3cf4eeac9627d0e1066b20ce48701d62d7170afc7"
