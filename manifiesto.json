@@ -1,9 +1,9 @@
 {
- "version": "2026-12-29-kaggle",
+ "version": "2026-12-29-chromium-kaggle",
  "paquete": {
   "url": "paquete.zip",
-  "sha256": "84c835cda8a43284e59e07638c3e8204e23071e01ec4ee257d212d4237d79385",
-  "tamano": 1930765
+  "sha256": "66df55b5c865edd87682987365eaef9a57b4e34653f1aea8a32be4bb287a0118",
+  "tamano": 1931244
  },
  "archivos": {
   "motor/CONTRATOS.md": {
@@ -37,7 +37,7 @@
    "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
   },
   "motor/hacer.py": {
-   "sha256": "8efb35f81b24336496d7979dbe10cbedf1d81a130529b7e584f0b00c4a9ad0b4"
+   "sha256": "302fdaf996196b0dfd176f0528fb3c85ab4e29d75f1ce7cd18d2b56b5883a882"
   },
   "motor/ingles.py": {
    "sha256": "300d3a97fa44d69dc9a76ca2d2958a1dbda143af6b4eba6418860f2871d4a164"
@@ -460,7 +460,7 @@
    "sha256": "990ab44b34401680440a61d32b154599f16c24d5daf566963fd268218ec254e7"
   },
   "programa/nucleo.py": {
-   "sha256": "5b4f6b367f86193fa8048c5fdcc23cfc780299c1abce3135c14279cd77b275c2"
+   "sha256": "0c2ad6b9b541b9b51295aef7feaff4ec1d9aa0f93074399571a58a7a80e91fd5"
   },
   "programa/pagina/index.html": {
    "sha256": "df1fa20ee5f3b7406f83df5f2e25a83a9089538d4e82b8085cc44c252a653dec"
