@@ -1,9 +1,9 @@
 {
- "version": "2026-12-29-mentira-frente",
+ "version": "2026-12-29-kaggle",
  "paquete": {
   "url": "paquete.zip",
-  "sha256": "af33c02b1a4f3d3929ac1cdca45547bb46043da350d7d3d16bc9610406b978de",
-  "tamano": 1930048
+  "sha256": "84c835cda8a43284e59e07638c3e8204e23071e01ec4ee257d212d4237d79385",
+  "tamano": 1930765
  },
  "archivos": {
   "motor/CONTRATOS.md": {
@@ -37,7 +37,7 @@
    "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
   },
   "motor/hacer.py": {
-   "sha256": "88cc50a9c7de9667f1598e60307604f16f9494c8388515f81f7105bbdf874afb"
+   "sha256": "8efb35f81b24336496d7979dbe10cbedf1d81a130529b7e584f0b00c4a9ad0b4"
   },
   "motor/ingles.py": {
    "sha256": "300d3a97fa44d69dc9a76ca2d2958a1dbda143af6b4eba6418860f2871d4a164"
@@ -466,7 +466,7 @@
    "sha256": "df1fa20ee5f3b7406f83df5f2e25a83a9089538d4e82b8085cc44c252a653dec"
   },
   "programa/programa.py": {
-   "sha256": "d07e96b312376f119aa30760d943f79f6a6e55c09326880932e02ee7872fbffc"
+   "sha256": "8543b21e57f0a0c73f67c302e8e9056ddc8d63c5c50ef09386d10597bca6582d"
   },
   "programa/publicar_actualizacion.py": {
    "sha256": "b83c3c88f79c5b2b12b1d8b3cf4eeac9627d0e1066b20ce48701d62d7170afc7"
