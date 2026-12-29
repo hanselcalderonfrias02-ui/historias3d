@@ -1,9 +1,9 @@
 {
- "version": "2026-12-28-paquete",
+ "version": "2026-12-28-estornudo",
  "paquete": {
   "url": "paquete.zip",
-  "sha256": "4f2aa0e28279ac071c886aeae0ff1ad7ff4806654f73e0d51d003fd5288accd5",
-  "tamano": 1901590
+  "sha256": "b9f784a2453ad873e5a51bea2948bfa0da7744aaabd7911af7653f7cdd7cb1db",
+  "tamano": 1918479
  },
  "archivos": {
   "motor/CONTRATOS.md": {
@@ -124,7 +124,7 @@
    "sha256": "bfe960c050f5d188c63d8aa74b8eb6bbbb080848c2f6f12b31b555402d9f564a"
   },
   "motor/pagina/decorados/grandes_exteriores.js": {
-   "sha256": "0ea2e099e276012dca75d799cf235d64929622146da41265c6257e31af7148cf"
+   "sha256": "ad5499cb39c6bf4a2f61b13bd94490937ed7fcd06c30aba08a3ad03b9586654e"
   },
   "motor/pagina/decorados/grandes_interiores.js": {
    "sha256": "308cf01b180870d6bbc5c390da8db55c7fc2952beb1966d0fe6cb9b36b859acf"
@@ -169,13 +169,13 @@
    "sha256": "c5b50c8d4d14137b41034ee3069c1cbdf8b9c9c06de562443872700ae9d619f6"
   },
   "motor/pagina/decorados/piscina.js": {
-   "sha256": "4183b5c4976bea92cde12f3f60530625af59d560e9012eba921434beaaf54014"
+   "sha256": "f8afe840768378ee0e6e08050b5f3326fd829ebe73de0f24a310409b6eeea4b3"
   },
   "motor/pagina/decorados/plato.js": {
    "sha256": "915dc5320f45623c41e98edb85ac45301056dc22fdc2be5e634910fef2f0b932"
   },
   "motor/pagina/decorados/playa.js": {
-   "sha256": "e3d09da3246a557e164b9b0d037ee44660de35419c8a6c5b187eeca7c131a26d"
+   "sha256": "3251babf1cfedf74ab83293d8652668236eb415d67780059afa02add4f03f3f2"
   },
   "motor/pagina/decorados/plaza.js": {
    "sha256": "cb50c5e746d473b6f4288a1e6d3a86cd9fcf00884ed305b26eb5cca6908acdb9"
@@ -199,10 +199,10 @@
    "sha256": "a865757d1aebae60be6af0cf116f516ee62f7ac11f834150e92fb4a1dbb6c218"
   },
   "motor/pagina/escena/acciones.js": {
-   "sha256": "4f546e774bb9aa724065a39a3cb7dd92e3aa1cf7ecebe0dfcfd732829a3b042c"
+   "sha256": "4f74f6280566dfd76c1d67fc3608df9be92fd6967d756d4916c48930ce7e8045"
   },
   "motor/pagina/escena/camaras.js": {
-   "sha256": "f4cc5dfcdbf21d01dcc2e67de0fb51e9b9d907f93c4f74e1d955d9686d1cc7b2"
+   "sha256": "a506f50c9d71ea4bfeeeaf63008a18eb46b3cdce41c25cb23ccabaa234d86b77"
   },
   "motor/pagina/escena/catalogo.js": {
    "sha256": "69a768895e30f2aad5a94c4d061238695040f1ff02d85f2518684c4cc636be56"
@@ -211,10 +211,10 @@
    "sha256": "8a0b91b352c445f0bc09c5cee5246c32416b96d8c6054e18a98d4ac42789709b"
   },
   "motor/pagina/escena/revisar.js": {
-   "sha256": "f414ee7b4bbaa4fa09f8423f66fa72ab428eda76c2c22d6e2973ca80a52dfb5b"
+   "sha256": "f43b194bf2cce2843392fe98ee87a5d4928b6ca3d4a0f55aed06fec2c0a2bdb5"
   },
   "motor/pagina/historias.js": {
-   "sha256": "b37add4c54959aa2d90d9d2a39d11b6bca8e1957ec19b3e0018077438416071e"
+   "sha256": "b0dc0932cbcf20b4c9eee538f9ef8642dc43706914b4e610035461975747cf49"
   },
   "motor/pagina/index.html": {
    "sha256": "218f51dca62e5146afbe5e1a6db6e2182038fc7a02dbefa0607009542e25e83e"
@@ -268,7 +268,7 @@
    "sha256": "47c88a9efdc0abefb9348da15c2203be0ead553b3e1ae04345057b5a6b36b718"
   },
   "motor/pagina/munecos/gestos.js": {
-   "sha256": "42c6c918ca1a2b0503c1e40f978a1f40abc4a3d77091601ff52da5998915c91d"
+   "sha256": "5d7ab8f9737c5bfffe58294ba75829db7f6cf3c5fdb81f5b3c124ed69c527102"
   },
   "motor/pagina/munecos/indice.js": {
    "sha256": "5c276bae8856388dee06256e83090797cc6b89da3c00197ebe750d98836b4d62"
@@ -280,10 +280,10 @@
    "sha256": "d96b135fd11a7a816c3df9a84fdba523eb9f393b4c385bd90e60cf16921c5d29"
   },
   "motor/pagina/munecos/reparto.js": {
-   "sha256": "2bfec9dc840c28ac7b5a4a96ca5452df0569f202c60d949e6020c78b31e71f2b"
+   "sha256": "3f8ff9cb08e106d64e7a1c32520302ff33bc97a96a39175428f755479cacd5e2"
   },
   "motor/pagina/munecos.js": {
-   "sha256": "6beec1814342840f95f2ac1c471e238c4a7696fb73ca6f5ba6160145bbad7bfa"
+   "sha256": "baa0995b2f99e7eb21c64eb61af037d579c6e8d12a2bc4ef235abceeb1566221"
   },
   "motor/pagina/objetos/animales.js": {
    "sha256": "db42f42801d4eb899d96c96d3fdceed211e8fbaba8473f00d00c06ee011841e4"
@@ -325,16 +325,16 @@
    "sha256": "d58cbabff5ecc7b24aca80fa2840a91ae49d53deb4e807e44ce8f6b7badb941a"
   },
   "motor/rodaje/continuidad.py": {
-   "sha256": "9b8af167d2bdc7e4cd2a231ed1c0387aad1d5ccc76f9727fd342d395d44213c1"
+   "sha256": "d65430399f2019013cad9eb03d5464b5f99720c7576fdde0b45bad1eed6413f0"
   },
   "motor/rodaje/director.py": {
-   "sha256": "8d79af50f5311afedd8ddaabd14762a508d34de55f7c19cd1baac66ef30ff47e"
+   "sha256": "93d66f6076d54492d4ccf7115720ff58fc258779b1650d8afc16fa9e43f9f75b"
   },
   "motor/rodaje/lector.py": {
    "sha256": "4335221cccb044113827c474f0a3495b20693009aa24083cf84ebcbcf6db7168"
   },
   "motor/rodaje/sinonimos.txt": {
-   "sha256": "a6464bafc6eb114e2cdbfaad81b3ec2047b49cd5785953c07a3b59521d15ec46"
+   "sha256": "9d2db9d5391bcb229b96758d15615acef3cc14dc2fbed811004f2101320be0c7"
   },
   "motor/rodaje/vocabulario.py": {
    "sha256": "792db6b05a1122abeec6df2e426279eea04e4e51facebbe9cdb1de4b3301be11"
