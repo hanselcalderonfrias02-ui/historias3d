@@ -1,9 +1,9 @@
 {
- "version": "2026-12-29-audio-ingles",
+ "version": "2026-12-29-abrazo-mesa",
  "paquete": {
   "url": "paquete.zip",
-  "sha256": "237b6558658e54f9b93bd3765098520ae7abd48ffec0b759fc777b95079968af",
-  "tamano": 1925677
+  "sha256": "1e24e5c205b1a69e922e12818f670b4eebbfc1b8edfa0b1e537eeb6d26b81a7e",
+  "tamano": 1928460
  },
  "archivos": {
   "motor/CONTRATOS.md": {
@@ -202,7 +202,7 @@
    "sha256": "a865757d1aebae60be6af0cf116f516ee62f7ac11f834150e92fb4a1dbb6c218"
   },
   "motor/pagina/escena/acciones.js": {
-   "sha256": "4f74f6280566dfd76c1d67fc3608df9be92fd6967d756d4916c48930ce7e8045"
+   "sha256": "e2b99daf918384a7f654448ccf1043a2328a0d798031029ead428dce510430f5"
   },
   "motor/pagina/escena/camaras.js": {
    "sha256": "a506f50c9d71ea4bfeeeaf63008a18eb46b3cdce41c25cb23ccabaa234d86b77"
@@ -331,7 +331,7 @@
    "sha256": "d65430399f2019013cad9eb03d5464b5f99720c7576fdde0b45bad1eed6413f0"
   },
   "motor/rodaje/director.py": {
-   "sha256": "93d66f6076d54492d4ccf7115720ff58fc258779b1650d8afc16fa9e43f9f75b"
+   "sha256": "57d95ea00c5ebe08278926b9968e72c1c260b0cec1c709ffcea36bb0c5bfb456"
   },
   "motor/rodaje/lector.py": {
    "sha256": "4335221cccb044113827c474f0a3495b20693009aa24083cf84ebcbcf6db7168"
