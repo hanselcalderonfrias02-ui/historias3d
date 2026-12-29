@@ -1,9 +1,9 @@
 {
- "version": "2026-12-29-abrazo-mesa",
+ "version": "2026-12-29-mentira-frente",
  "paquete": {
   "url": "paquete.zip",
-  "sha256": "1e24e5c205b1a69e922e12818f670b4eebbfc1b8edfa0b1e537eeb6d26b81a7e",
-  "tamano": 1928460
+  "sha256": "af33c02b1a4f3d3929ac1cdca45547bb46043da350d7d3d16bc9610406b978de",
+  "tamano": 1930048
  },
  "archivos": {
   "motor/CONTRATOS.md": {
@@ -13,13 +13,13 @@
    "sha256": "92b5a10d884ce5bb42199a24e8cb13011e2dbb0ae9bde1c4c3662d90bd480de8"
   },
   "motor/FORMATO-RODAJE.md": {
-   "sha256": "a0ffb8f4860f99d57e427608403012f505223b32d8819d5fad7bded5e234b823"
+   "sha256": "2f17e4ca2497bdd07f3af411dd5b459d75adcde4b8a88992934194ef07b631ff"
   },
   "motor/actuacion.py": {
    "sha256": "e75be003b2b2cd912c5c43c7331117dc9d15c929f8798b9c128aee8049a24cbc"
   },
   "motor/catalogo.json": {
-   "sha256": "a422354a91628972cb1c17248d01e93516bdd4888790ae3840babd10f62e460d"
+   "sha256": "5745e778a2809a637af639233615b9af4eee5490317f5080d6fd1a0e2d35550f"
   },
   "motor/comparar.py": {
    "sha256": "d98bf7f812274e4cbd6e71235c70fbfd2cfc2b352d5526257697422a76082143"
@@ -226,7 +226,7 @@
    "sha256": "f5aa51d9d4c8be0baef2daab889fbef6c7aab30cc64c33e7fb9db71e6efb39a9"
   },
   "motor/pagina/insertos/efectos.js": {
-   "sha256": "56c81852b003237b8b4b71d06e296b5f5f0024bc4de02e9c7262751c481c2fac"
+   "sha256": "80c6680226bd77c6f0fc62ec7e9024403d4a6acdb815f9f9eafe97123c899f93"
   },
   "motor/pagina/insertos/indice.js": {
    "sha256": "6b7646a082d6be7cc6861e8db7008c27a28b74f321718a73837716fc5affd8bd"
@@ -328,10 +328,10 @@
    "sha256": "d58cbabff5ecc7b24aca80fa2840a91ae49d53deb4e807e44ce8f6b7badb941a"
   },
   "motor/rodaje/continuidad.py": {
-   "sha256": "d65430399f2019013cad9eb03d5464b5f99720c7576fdde0b45bad1eed6413f0"
+   "sha256": "fc953c40b7e90a581796db51c44151231887530affb0b0da05254f0212d2fd01"
   },
   "motor/rodaje/director.py": {
-   "sha256": "57d95ea00c5ebe08278926b9968e72c1c260b0cec1c709ffcea36bb0c5bfb456"
+   "sha256": "0de3a2891fd4af17d24fdf1ab811814350fdb1a9564abc4de8f3d5598d44f6d1"
   },
   "motor/rodaje/lector.py": {
    "sha256": "4335221cccb044113827c474f0a3495b20693009aa24083cf84ebcbcf6db7168"
