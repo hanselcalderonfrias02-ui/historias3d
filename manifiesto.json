@@ -1,9 +1,9 @@
 {
- "version": "2026-12-29-chromium-kaggle",
+ "version": "2026-12-29-paralelo",
  "paquete": {
   "url": "paquete.zip",
-  "sha256": "66df55b5c865edd87682987365eaef9a57b4e34653f1aea8a32be4bb287a0118",
-  "tamano": 1931244
+  "sha256": "331b50a6020ae34ec0993fc8611d113030c1f9e4153d8120abc87da905d7cb75",
+  "tamano": 1932291
  },
  "archivos": {
   "motor/CONTRATOS.md": {
@@ -37,7 +37,7 @@
    "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
   },
   "motor/hacer.py": {
-   "sha256": "302fdaf996196b0dfd176f0528fb3c85ab4e29d75f1ce7cd18d2b56b5883a882"
+   "sha256": "84af83a2cdf33333f9467e4d1632b6cd1ba51efeaf4cb3e73ede1179f66bc8fb"
   },
   "motor/ingles.py": {
    "sha256": "300d3a97fa44d69dc9a76ca2d2958a1dbda143af6b4eba6418860f2871d4a164"
