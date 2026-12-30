@@ -1,9 +1,9 @@
 {
- "version": "2026-12-29-paralelo",
+ "version": "2026-12-29-negros",
  "paquete": {
   "url": "paquete.zip",
-  "sha256": "331b50a6020ae34ec0993fc8611d113030c1f9e4153d8120abc87da905d7cb75",
-  "tamano": 1932291
+  "sha256": "7ad26f9e3214edf7f4df18a5dfa3e76eed1799a966e9c4cfccc0c0e928941528",
+  "tamano": 1933573
  },
  "archivos": {
   "motor/CONTRATOS.md": {
@@ -37,7 +37,7 @@
    "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
   },
   "motor/hacer.py": {
-   "sha256": "84af83a2cdf33333f9467e4d1632b6cd1ba51efeaf4cb3e73ede1179f66bc8fb"
+   "sha256": "da22669a8127ebabd3221216f4d2f4bc4d51dd6d7ca7fa6d66295b9329d0e66c"
   },
   "motor/ingles.py": {
    "sha256": "300d3a97fa44d69dc9a76ca2d2958a1dbda143af6b4eba6418860f2871d4a164"
@@ -259,7 +259,7 @@
    "sha256": "a74d5527fed8ea9cdb97a901a1037e8caf24c143c13eb6024f25f58ba7458231"
   },
   "motor/pagina/motor.js": {
-   "sha256": "0614fc73e8a43fd4e7f25c4e788b53003986fb44c7415110096451335fd9edc9"
+   "sha256": "05f1a50cc44ba118bd85f2be9e152fc6a5412a020897a9cc42132e8807394838"
   },
   "motor/pagina/munecos/andar.js": {
    "sha256": "571850e21ef2e41eecf0dca9927997177a65612dc6e1c756fcb302438fdc1aa6"
