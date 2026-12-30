@@ -1,9 +1,9 @@
 {
- "version": "2026-12-29-negros",
+ "version": "2026-12-30-ingles",
  "paquete": {
   "url": "paquete.zip",
-  "sha256": "7ad26f9e3214edf7f4df18a5dfa3e76eed1799a966e9c4cfccc0c0e928941528",
-  "tamano": 1933573
+  "sha256": "4e9e3f5c747cfb8d9c389cd6858f4f09d1b84caf86d7b80f3143e4e007f21715",
+  "tamano": 1933763
  },
  "archivos": {
   "motor/CONTRATOS.md": {
@@ -460,10 +460,10 @@
    "sha256": "990ab44b34401680440a61d32b154599f16c24d5daf566963fd268218ec254e7"
   },
   "programa/nucleo.py": {
-   "sha256": "0c2ad6b9b541b9b51295aef7feaff4ec1d9aa0f93074399571a58a7a80e91fd5"
+   "sha256": "cc653f7c38624bdabb192103afcb3c48a313430d99f589cf5ad417a8613c3c66"
   },
   "programa/pagina/index.html": {
-   "sha256": "df1fa20ee5f3b7406f83df5f2e25a83a9089538d4e82b8085cc44c252a653dec"
+   "sha256": "4cc51eabfecc69fb142d28898a472563f1e2974703c22d9180bfb7c6d35e9922"
   },
   "programa/programa.py": {
    "sha256": "8543b21e57f0a0c73f67c302e8e9056ddc8d63c5c50ef09386d10597bca6582d"
